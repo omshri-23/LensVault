@@ -1,0 +1,36 @@
+
+# Compiled Java files
+*.class
+
+# Build output
+bin/
+build/
+out/
+target/
+
+# Eclipse temporary and workspace files
+.metadata/
+.settings/
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Packaged application files
+*.jar
+*.war
+*.exe
